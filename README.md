@@ -177,124 +177,121 @@ bioinformatics.
 
 ## Technical Expertise
 
-### Programming and Scientific Computing
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-- Scientific programming and workflow automation
-- Statistical modeling and data visualization
-- Reproducible computational environments
-- Large-scale biological data processing
-- GPU-enabled scientific computing
-
-### Biological AI and Foundation Models
-
-![scGPT](https://img.shields.io/badge/scGPT-Biological_AI-497F9C?style=flat-square)
-![Geneformer](https://img.shields.io/badge/Geneformer-Foundation_Models-7564A8?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-Model_Evaluation-548C81?style=flat-square)
-
-- Single-cell foundation-model evaluation
-- Biological representation learning
-- Embedding-space analysis
-- Cross-context model benchmarking
-- Perturbation-associated representation analysis
-- Biological fidelity and robustness assessment
-
-### Single-Cell Genomics and Multiomics
-
-![Seurat](https://img.shields.io/badge/Seurat-Single_Cell-4779B5?style=flat-square)
-![SingleCellExperiment](https://img.shields.io/badge/SingleCellExperiment-Bioconductor-4779B5?style=flat-square)
-![scRNA-seq](https://img.shields.io/badge/scRNA--seq-Transcriptomics-548C81?style=flat-square)
-![scATAC-seq](https://img.shields.io/badge/scATAC--seq-Epigenomics-7564A8?style=flat-square)
-
-- Single-cell transcriptomic analysis
-- Cell-state characterization
-- Dimensionality reduction and visualization
-- Pseudobulk analysis
-- Multiomics integration
-- Cell–cell interaction analysis
-- Cross-dataset biological validation
-
-### Regulatory Genomics and Transcriptomics
-
-- Bulk RNA-seq analysis
-- Differential gene-expression analysis
-- Functional enrichment and pathway analysis
-- Chromatin accessibility analysis
-- Chromatin interaction analysis
-- Promoter-associated regulatory mechanisms
-- Transcription factor and regulatory network analysis
-- Integration of transcriptomic and epigenomic evidence
-
-### Immunogenomics and Translational Biology
-
-- Host–virus interaction analysis
-- EBV-associated molecular regulation
-- HLA-associated immune mechanisms
-- Viral microRNA and target-gene analysis
-- Disease-associated molecular signatures
-- Cancer and inflammatory disease bioinformatics
-- Integration of computational and experimental evidence
-
-### Structural Bioinformatics
-
-- Protein structure analysis
-- Computational molecular modeling
-- Molecular docking
-- Molecular dynamics analysis
-- Structure-based therapeutic research
-
-### Experimental and Translational Research
-
-- Mammalian cell culture
-- Molecular and cellular biology
-- Gene and protein expression analysis
-- Immunological and biochemical assays
-- Experimental disease models
-- Translational interpretation of molecular findings
-
----
+| Domain | Methods and tools |
+|---|---|
+| Scientific programming | Python, R, Bash, Linux, Git |
+| Biological AI | scGPT, Geneformer, representation learning, sample-aware model evaluation |
+| Single-cell genomics | Seurat, SingleCellExperiment, SingleR, scran, celldex, pseudobulk analysis |
+| Cellular communication | CellChat, NicheNet |
+| Gene regulatory networks | SCENIC, AUCell, RcisTarget, GENIE3 |
+| Transcriptomics | DESeq2, edgeR, limma, bulk and single-cell RNA-seq |
+| Functional genomics | clusterProfiler, KEGGREST, pathview, msigdbr |
+| Regulatory genomics | ATAC-seq, chromatin interactions, Gviz, rtracklayer, Biostrings |
+| Immunogenomics | HLA-associated genomics, variant analysis, host gene regulation |
+| Structural bioinformatics | Molecular docking, molecular dynamics, AlphaFold, protein structure analysis |
+| Statistical computing | glmmTMB, lme4, mixtools, multivariate analysis |
+| Scientific visualization | ggplot2, ComplexHeatmap, pheatmap, igraph, ggraph, patchwork |
+| Research software | Workflow automation, GPU-enabled computing, provenance and reproducibility |
+| Experimental biology | Molecular biology, cell culture, viro-immunology and translational research |
 
 ## Computational Research Portfolio
 
+A collection of independently implemented, AI-assisted computational demonstrations reflecting my research interests and technical expertise.
+
+**Data confidentiality:** All demonstration datasets and generated results below are synthetic. These repositories do not contain original unpublished research datasets, actual analyzed research results, clinical data or original manuscript figures.
+
+My original scientific publications and existing public research resources are listed separately above.
+
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>EBV Foundation Model Atlas</h3>
-
-Single-cell biological AI benchmarking, multiomics
-integration and scientific reproducibility.
-
-<a href="https://github.com/Thangameeran/EBV-foundation-model-atlas">
-Explore research code
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Personal Research Website</h3>
-
-Academic publications, research interests, professional
-background and computational expertise.
-
-<a href="https://thangameeran.github.io">
-Visit research website
-</a>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Biological-AI-Benchmarking">Biological AI Benchmarking</a></h3>
+      <a href="https://github.com/Thangameeran/Biological-AI-Benchmarking"><img src="https://img.shields.io/badge/Python-Computational_Workflow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python workflow"></a>
+      <p>Group-aware cross-validation, PCA baselines and biological representation evaluation.</p>
+      <p><a href="https://github.com/Thangameeran/Biological-AI-Benchmarking">View repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Single-Cell-Multiomics">Single-Cell Multiomics</a></h3>
+      <a href="https://github.com/Thangameeran/Single-Cell-Multiomics">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Single-Cell-Multiomics/main/results/synthetic_demo/preview.png" width="100%" alt="Single-Cell Multiomics synthetic preview">
+      </a>
+      <p>Sample-aware pseudobulk analysis, PCA and paired RNA-ATAC concordance.</p>
+      <p><a href="https://github.com/Thangameeran/Single-Cell-Multiomics">View repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Cell-Cell-Communication">Cell-Cell Communication</a></h3>
+      <a href="https://github.com/Thangameeran/Cell-Cell-Communication">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Cell-Cell-Communication/main/results/synthetic_demo/preview.png" width="100%" alt="Cell-Cell Communication synthetic preview">
+      </a>
+      <p>Sample-aware ligand-receptor expression scoring and interaction summaries.</p>
+      <p><a href="https://github.com/Thangameeran/Cell-Cell-Communication">View repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Gene-Regulatory-Networks">Gene Regulatory Networks</a></h3>
+      <a href="https://github.com/Thangameeran/Gene-Regulatory-Networks">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Gene-Regulatory-Networks/main/results/synthetic_demo/preview.png" width="100%" alt="Gene Regulatory Networks synthetic preview">
+      </a>
+      <p>TF-target associations, target-set scoring and network visualization.</p>
+      <p><a href="https://github.com/Thangameeran/Gene-Regulatory-Networks">View repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Regulatory-Genomics-and-Epigenomics">Regulatory Genomics and Epigenomics</a></h3>
+      <a href="https://github.com/Thangameeran/Regulatory-Genomics-and-Epigenomics">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Regulatory-Genomics-and-Epigenomics/main/results/synthetic_demo/preview.png" width="100%" alt="Regulatory Genomics and Epigenomics synthetic preview">
+      </a>
+      <p>Genomic interval annotation, odds ratios and enrichment statistics.</p>
+      <p><a href="https://github.com/Thangameeran/Regulatory-Genomics-and-Epigenomics">View repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Cancer-Transcriptomics">Cancer Transcriptomics</a></h3>
+      <a href="https://github.com/Thangameeran/Cancer-Transcriptomics">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Cancer-Transcriptomics/main/results/synthetic_demo/preview.png" width="100%" alt="Cancer Transcriptomics synthetic preview">
+      </a>
+      <p>Exploratory expression analysis, gene-set scoring and biomarker evaluation.</p>
+      <p><a href="https://github.com/Thangameeran/Cancer-Transcriptomics">View repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Bulk-RNAseq-and-Pathway-Analysis">Bulk RNA-seq and Pathway Analysis</a></h3>
+      <a href="https://github.com/Thangameeran/Bulk-RNAseq-and-Pathway-Analysis">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Bulk-RNAseq-and-Pathway-Analysis/main/results/synthetic_demo/preview.png" width="100%" alt="Bulk RNA-seq and Pathway Analysis synthetic preview">
+      </a>
+      <p>Expression normalization, exploratory differential expression and enrichment.</p>
+      <p><a href="https://github.com/Thangameeran/Bulk-RNAseq-and-Pathway-Analysis">View repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Immunogenomics-and-Variant-Analysis">Immunogenomics and Variant Analysis</a></h3>
+      <a href="https://github.com/Thangameeran/Immunogenomics-and-Variant-Analysis">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Immunogenomics-and-Variant-Analysis/main/results/synthetic_demo/preview.png" width="100%" alt="Immunogenomics and Variant Analysis synthetic preview">
+      </a>
+      <p>Genotype QC, allele frequencies and exploratory genetic associations.</p>
+      <p><a href="https://github.com/Thangameeran/Immunogenomics-and-Variant-Analysis">View repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Structural-Bioinformatics">Structural Bioinformatics</a></h3>
+      <a href="https://github.com/Thangameeran/Structural-Bioinformatics">
+        <img src="https://raw.githubusercontent.com/Thangameeran/Structural-Bioinformatics/main/results/synthetic_demo/preview.png" width="100%" alt="Structural Bioinformatics synthetic preview">
+      </a>
+      <p>Structural alignment, RMSD, molecular dynamics metrics and docking-score analysis.</p>
+      <p><a href="https://github.com/Thangameeran/Structural-Bioinformatics">View repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thangameeran/Scientific-AI-and-Automation">Scientific AI and Automation</a></h3>
+      <a href="https://github.com/Thangameeran/Scientific-AI-and-Automation"><img src="https://img.shields.io/badge/Python-Computational_Workflow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python workflow"></a>
+      <p>Research provenance, file integrity and reproducible workflow utilities.</p>
+      <p><a href="https://github.com/Thangameeran/Scientific-AI-and-Automation">View repository</a></p>
+    </td>
+  </tr>
 </table>
 
-Additional research workflows and scientific software
-resources will be shared as they become available for
-public release.
-
----
+[View all GitHub repositories](https://github.com/Thangameeran?tab=repositories) | [Personal research website](https://thangameeran.github.io/)
 
 ## Academic and Professional Background
 

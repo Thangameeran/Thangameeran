@@ -206,7 +206,7 @@ My original scientific publications and existing public research resources are l
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Thangameeran/Biological-AI-Benchmarking">Biological AI Benchmarking</a></h3>
-      <a href="https://github.com/Thangameeran/Biological-AI-Benchmarking"><img src="https://img.shields.io/badge/Python-Computational_Workflow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python workflow"></a>
+      <a href="https://github.com/Thangameeran/Biological-AI-Benchmarking"><img src="./assets/biological-ai-benchmarking.svg" width="100%" alt="Biological AI Benchmarking workflow diagram"></a>
       <p>Group-aware cross-validation, PCA baselines and biological representation evaluation.</p>
       <p><a href="https://github.com/Thangameeran/Biological-AI-Benchmarking">View repository</a></p>
     </td>
@@ -284,7 +284,7 @@ My original scientific publications and existing public research resources are l
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Thangameeran/Scientific-AI-and-Automation">Scientific AI and Automation</a></h3>
-      <a href="https://github.com/Thangameeran/Scientific-AI-and-Automation"><img src="https://img.shields.io/badge/Python-Computational_Workflow-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python workflow"></a>
+      <a href="https://github.com/Thangameeran/Scientific-AI-and-Automation"><img src="./assets/scientific-ai-automation.svg" width="100%" alt="Scientific AI &amp; Automation workflow diagram"></a>
       <p>Research provenance, file integrity and reproducible workflow utilities.</p>
       <p><a href="https://github.com/Thangameeran/Scientific-AI-and-Automation">View repository</a></p>
     </td>

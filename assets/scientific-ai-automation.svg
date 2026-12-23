@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" rx="16" fill="#F8FAFC"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<text x="450" y="55" font-size="30" font-weight="bold" fill="#243B53">Scientific AI &amp; Automation</text>
+<text x="450" y="88" font-size="19" fill="#64748B">Reproducibility and research provenance</text>
+<rect x="30" y="130" width="240" height="220" rx="14" fill="#E4EEF8" stroke="#456C96" stroke-width="2"/>
+<circle cx="150" cy="174" r="23" fill="#456C96"/>
+<text x="150" y="182" font-size="23" font-weight="bold" fill="white">1</text>
+<text x="150" y="225" font-size="23" font-weight="bold" fill="#456C96">Input</text>
+<text x="150" y="262" font-size="17" fill="#334155">Selected files</text>
+<text x="150" y="291" font-size="17" fill="#334155">Research metadata</text>
+<text x="150" y="320" font-size="17" fill="#334155">Evidence records</text>
+<path d="M281 240 H319 m-10 -8 l10 8 -10 8" fill="none" stroke="#64748B" stroke-width="3"/>
+<rect x="330" y="130" width="240" height="220" rx="14" fill="#E7F3EE" stroke="#398674" stroke-width="2"/>
+<circle cx="450" cy="174" r="23" fill="#398674"/>
+<text x="450" y="182" font-size="23" font-weight="bold" fill="white">2</text>
+<text x="450" y="225" font-size="23" font-weight="bold" fill="#398674">Processing</text>
+<text x="450" y="262" font-size="17" fill="#334155">SHA-256 hashing</text>
+<text x="450" y="291" font-size="17" fill="#334155">Manifest creation</text>
+<text x="450" y="320" font-size="17" fill="#334155">Input validation</text>
+<path d="M581 240 H619 m-10 -8 l10 8 -10 8" fill="none" stroke="#64748B" stroke-width="3"/>
+<rect x="630" y="130" width="240" height="220" rx="14" fill="#EEE8F5" stroke="#8263A5" stroke-width="2"/>
+<circle cx="750" cy="174" r="23" fill="#8263A5"/>
+<text x="750" y="182" font-size="23" font-weight="bold" fill="white">3</text>
+<text x="750" y="225" font-size="23" font-weight="bold" fill="#8263A5">Verification</text>
+<text x="750" y="262" font-size="17" fill="#334155">Integrity report</text>
+<text x="750" y="291" font-size="17" fill="#334155">Evidence index</text>
+<text x="750" y="320" font-size="17" fill="#334155">Provenance records</text>
+<rect x="30" y="390" width="840" height="65" rx="10" fill="#E8EDF3"/>
+<text x="450" y="429" font-size="18" fill="#334155">Traceable, verifiable and reproducible scientific workflows</text>
+<text x="450" y="490" font-size="15" fill="#64748B">Conceptual workflow illustration — no original research data</text>
+</g></svg>
